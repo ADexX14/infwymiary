@@ -1,0 +1,36 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.45,
+  "downfall": 0.8,
+  "attributes": {
+    "minecraft:visual/sky_color": "#1b54a1",
+    "minecraft:visual/fog_color": "#611bbd",
+    "minecraft:visual/water_fog_color": "#549156"
+  },
+  "effects": {
+    "water_color": "#bd9b35",
+    "grass_color": "#999f31",
+    "foliage_color": "#770e8f"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:spider",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "minecraft:cow",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}

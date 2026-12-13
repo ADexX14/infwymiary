@@ -1,0 +1,36 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.33,
+  "downfall": 0.84,
+  "attributes": {
+    "minecraft:visual/sky_color": "#9a88fb",
+    "minecraft:visual/fog_color": "#2e6a02",
+    "minecraft:visual/water_fog_color": "#2f7d94"
+  },
+  "effects": {
+    "water_color": "#3a4db4",
+    "grass_color": "#3a67cd",
+    "foliage_color": "#833dec"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:enderman",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "minecraft:sheep",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}

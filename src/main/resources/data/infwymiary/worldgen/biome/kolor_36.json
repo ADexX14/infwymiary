@@ -1,0 +1,36 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.59,
+  "downfall": 0.7,
+  "attributes": {
+    "minecraft:visual/sky_color": "#6eb3c7",
+    "minecraft:visual/fog_color": "#9b7a52",
+    "minecraft:visual/water_fog_color": "#18b7d2"
+  },
+  "effects": {
+    "water_color": "#bfed13",
+    "grass_color": "#78ee77",
+    "foliage_color": "#52c984"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:blaze",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "minecraft:goat",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}

@@ -1,0 +1,36 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.95,
+  "downfall": 0.91,
+  "attributes": {
+    "minecraft:visual/sky_color": "#af3812",
+    "minecraft:visual/fog_color": "#aad84f",
+    "minecraft:visual/water_fog_color": "#24ed18"
+  },
+  "effects": {
+    "water_color": "#b7637d",
+    "grass_color": "#4c448f",
+    "foliage_color": "#646d0e"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:witch",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "minecraft:cow",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}

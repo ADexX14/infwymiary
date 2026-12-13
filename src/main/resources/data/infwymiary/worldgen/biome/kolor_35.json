@@ -1,0 +1,36 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.4,
+  "downfall": 0.32,
+  "attributes": {
+    "minecraft:visual/sky_color": "#7ffd8f",
+    "minecraft:visual/fog_color": "#b66c91",
+    "minecraft:visual/water_fog_color": "#262dcb"
+  },
+  "effects": {
+    "water_color": "#c54033",
+    "grass_color": "#4f779f",
+    "foliage_color": "#9b41ad"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:slime",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "minecraft:cow",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}

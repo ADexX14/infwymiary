@@ -1,0 +1,36 @@
+{
+  "has_precipitation": true,
+  "temperature": 1.33,
+  "downfall": 0.79,
+  "attributes": {
+    "minecraft:visual/sky_color": "#c81715",
+    "minecraft:visual/fog_color": "#748523",
+    "minecraft:visual/water_fog_color": "#2d1671"
+  },
+  "effects": {
+    "water_color": "#c6600b",
+    "grass_color": "#060fb1",
+    "foliage_color": "#6329a6"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:spider",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "minecraft:llama",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}

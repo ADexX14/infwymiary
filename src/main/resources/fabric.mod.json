@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "infwymiary",
+  "version": "1.0.0",
+  "name": "Nieskonczone Wymiary",
+  "description": "Wrzuc ksiazke do portalu Netheru - inspirowane 20w14infinite.",
+  "environment": "*",
+  "entrypoints": { "main": ["pl.infwymiary.InfMod"] },
+  "mixins": ["infwymiary.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}

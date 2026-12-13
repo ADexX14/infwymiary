@@ -1,0 +1,36 @@
+{
+  "has_precipitation": true,
+  "temperature": 1.37,
+  "downfall": 0.6,
+  "attributes": {
+    "minecraft:visual/sky_color": "#578a20",
+    "minecraft:visual/fog_color": "#b15f2b",
+    "minecraft:visual/water_fog_color": "#f2a927"
+  },
+  "effects": {
+    "water_color": "#90a637",
+    "grass_color": "#32358c",
+    "foliage_color": "#bd2d10"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:ghast",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "minecraft:panda",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}

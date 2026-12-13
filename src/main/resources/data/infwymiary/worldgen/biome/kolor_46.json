@@ -1,0 +1,36 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.13,
+  "downfall": 0.74,
+  "attributes": {
+    "minecraft:visual/sky_color": "#6ad6a1",
+    "minecraft:visual/fog_color": "#27b11c",
+    "minecraft:visual/water_fog_color": "#359b1d"
+  },
+  "effects": {
+    "water_color": "#7442b5",
+    "grass_color": "#af8d0b",
+    "foliage_color": "#d86fb7"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:skeleton",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "minecraft:sheep",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}

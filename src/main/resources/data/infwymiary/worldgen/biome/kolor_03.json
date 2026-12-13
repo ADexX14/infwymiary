@@ -1,0 +1,36 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.31,
+  "downfall": 0.49,
+  "attributes": {
+    "minecraft:visual/sky_color": "#9b43a9",
+    "minecraft:visual/fog_color": "#9db547",
+    "minecraft:visual/water_fog_color": "#1767e0"
+  },
+  "effects": {
+    "water_color": "#305fc8",
+    "grass_color": "#6f05ca",
+    "foliage_color": "#3f7013"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:skeleton",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "minecraft:camel",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}

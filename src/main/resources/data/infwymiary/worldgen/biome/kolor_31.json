@@ -1,0 +1,36 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.25,
+  "downfall": 0.71,
+  "attributes": {
+    "minecraft:visual/sky_color": "#41e313",
+    "minecraft:visual/fog_color": "#beba04",
+    "minecraft:visual/water_fog_color": "#2d2a6b"
+  },
+  "effects": {
+    "water_color": "#129305",
+    "grass_color": "#5b3780",
+    "foliage_color": "#bc17d1"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:ghast",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "minecraft:frog",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}

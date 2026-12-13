@@ -1,0 +1,36 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.06,
+  "downfall": 0.4,
+  "attributes": {
+    "minecraft:visual/sky_color": "#a8b92b",
+    "minecraft:visual/fog_color": "#833c2f",
+    "minecraft:visual/water_fog_color": "#3f6278"
+  },
+  "effects": {
+    "water_color": "#864595",
+    "grass_color": "#242091",
+    "foliage_color": "#1b7e7a"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:skeleton",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "minecraft:pig",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}

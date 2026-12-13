@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.infwymiary.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["NetherPortalMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
